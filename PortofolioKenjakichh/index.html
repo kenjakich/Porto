@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d12" />
+  <meta name="description" content="PortofolioKenjakichh — kumpulan game yang dibuat dan bisa dimainkan." />
+  <title>PortofolioKenjakichh — Game Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="PortofolioKenjakichh home"><span class="brand-mark">K</span><span>Portofolio<span class="brand-muted">Kenjakichh</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#games">Games</a><a href="#about">About</a><a href="#links">Links</a>
+      <a class="nav-cta" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer">Itch.io <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> GAME DEVELOPER PORTFOLIO</div>
+        <h1>Small worlds.<br><span class="gradient-text">Big adventures.</span></h1>
+        <p class="hero-description">Halo! Selamat datang di tempat saya memamerkan game yang telah dibuat. Pilih game, jelajahi, dan coba mainkan langsung.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#games">Jelajahi Game <span>↓</span></a>
+          <a class="button button-quiet" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer">Kunjungi itch.io <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>🎮 Indie games</span><i></i><span>🛠️ Made with curiosity</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi dekoratif game">
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="pixel-sun"></div>
+        <div class="game-window">
+          <div class="window-bar"><span></span><span></span><span></span><small>PLAYER_ONE.exe</small></div>
+          <div class="game-scene">
+            <div class="scene-stars">✦　·　✧　　·　✦</div>
+            <div class="scene-moon"></div>
+            <div class="scene-mountain mountain-back"></div><div class="scene-mountain mountain-front"></div>
+            <div class="scene-player"><b></b><i></i></div>
+            <div class="scene-platform"></div>
+            <div class="scene-label">PRESS START <span>▸</span></div>
+          </div>
+        </div>
+        <div class="floating-chip chip-top">LEVEL 01 <b>↗</b></div>
+        <div class="floating-chip chip-bottom"><span class="chip-pulse"></span> READY TO PLAY</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Portfolio highlights"><div class="ticker-track"><span>GAME DEVELOPMENT</span><b>✳</b><span>CREATIVE EXPERIMENTS</span><b>✳</b><span>PLAY • EXPLORE • REPEAT</span><b>✳</b><span>GAME DEVELOPMENT</span><b>✳</b><span>CREATIVE EXPERIMENTS</span><b>✳</b></div></section>
+
+    <section class="section-wrap games-section" id="games">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / THE ARCADE</div><h2>Featured <span class="gradient-text">games.</span></h2><p>Beberapa game pilihan yang bisa kamu coba.</p></div>
+        <a class="text-link" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer">Semua game di itch.io <span>↗</span></a>
+      </div>
+      <div class="game-grid" id="gameGrid">
+        <!-- KARTU GAME: Duplikat satu <article class="game-card"> untuk menambah game. Edit judul, deskripsi, gambar, tag, dan link. -->
+        <article class="game-card">
+          <a class="game-cover cover-purple" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer" aria-label="Buka game Pixel Quest">
+            <span class="cover-tag">FEATURED</span><span class="cover-symbol">✦</span><span class="cover-title">PIXEL<br>QUEST</span><span class="cover-bottom">YOUR NEXT ADVENTURE</span>
+          </a>
+          <div class="game-info"><div><h3>Pixel Quest</h3><p>Petualangan pixel-art penuh kejutan.</p></div><span class="game-number">01</span></div>
+          <div class="game-footer"><div class="tags"><span>Adventure</span><span>2D</span></div><a class="play-link" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer">Play game <span>↗</span></a></div>
+        </article>
+        <article class="game-card">
+          <a class="game-cover cover-orange" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer" aria-label="Buka game Neon Drift">
+            <span class="cover-tag">NEW PROJECT</span><span class="cover-symbol">◈</span><span class="cover-title">NEON<br>DRIFT</span><span class="cover-bottom">FIND YOUR OWN SPEED</span>
+          </a>
+          <div class="game-info"><div><h3>Neon Drift</h3><p>Tantangan arcade dengan nuansa neon.</p></div><span class="game-number">02</span></div>
+          <div class="game-footer"><div class="tags"><span>Arcade</span><span>Casual</span></div><a class="play-link" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer">Play game <span>↗</span></a></div>
+        </article>
+        <article class="game-card">
+          <a class="game-cover cover-green" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer" aria-label="Buka game Tiny Planet">
+            <span class="cover-tag">EXPERIMENT</span><span class="cover-symbol">✺</span><span class="cover-title">TINY<br>PLANET</span><span class="cover-bottom">A LITTLE WORLD TO EXPLORE</span>
+          </a>
+          <div class="game-info"><div><h3>Tiny Planet</h3><p>Eksplorasi dunia kecil yang unik.</p></div><span class="game-number">03</span></div>
+          <div class="game-footer"><div class="tags"><span>Puzzle</span><span>Indie</span></div><a class="play-link" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer">Play game <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="template-note"><span>✳</span> Ini masih contoh template. Ganti judul, deskripsi, kategori, cover, dan URL dengan game milikmu.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-inner">
+        <div class="about-stamp">K<span>✳</span></div>
+        <div class="about-copy"><div class="eyebrow">02 / BEHIND THE GAMES</div><h2>Making games,<br><span class="gradient-text">one idea at a time.</span></h2><p>Saya adalah kreator yang suka bereksperimen dan membuat pengalaman bermain yang menyenangkan. Halaman ini menjadi rumah untuk proyek-proyek game yang saya kerjakan.</p><a class="text-link" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer">Kenali karya saya <span>↗</span></a></div>
+        <div class="about-facts"><div><strong>03<span>+</span></strong><small>PROJECT SPOTLIGHTS</small></div><div><strong>∞</strong><small>IDEAS TO EXPLORE</small></div><div><strong>100<span>%</span></strong><small>MADE WITH PASSION</small></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap links-section" id="links">
+      <div class="section-heading"><div><div class="eyebrow">03 / FIND ME ONLINE</div><h2>Explore more <span class="gradient-text">links.</span></h2><p>Temukan game dan aktivitas saya di platform lain.</p></div></div>
+      <div class="link-grid">
+        <a class="link-card" href="https://kenjakichh.itch.io/" target="_blank" rel="noreferrer"><span class="link-icon itch-icon">⌁</span><span><strong>itch.io</strong><small>Play my games & discover projects</small></span><b>↗</b></a>
+        <a class="link-card" href="https://github.com/" target="_blank" rel="noreferrer"><span class="link-icon github-icon">⌘</span><span><strong>GitHub</strong><small>Source code & development</small></span><b>↗</b></a>
+        <a class="link-card" href="mailto:hello@example.com"><span class="link-icon mail-icon">✉</span><span><strong>Email</strong><small>Say hello or collaborate</small></span><b>↗</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">K</span><span>Portofolio<span class="brand-muted">Kenjakichh</span></span></a><p>Made with curiosity <span>✳</span> © <span id="year"></span> Kenjakichh</p><a href="#home" class="back-top">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
